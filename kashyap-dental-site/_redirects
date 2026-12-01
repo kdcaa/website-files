@@ -1,0 +1,35 @@
+# Netlify redirects for kashyapdental.com.np (added 2026-12-01)
+
+# Treatment pages: serve /slug from slug.html (backstop in case pretty URLs are off)
+/dental-implants        /dental-implants.html        200
+/root-canal             /root-canal.html             200
+/braces                 /braces.html                 200
+/teeth-whitening        /teeth-whitening.html        200
+/pediatric-dentistry    /pediatric-dentistry.html    200
+/patients-from-nearby   /patients-from-nearby.html   200
+
+# Old addresses Google still has (they returned 404 after the one-page rebuild)
+/reviews        /#reviews     301
+/faq            /#faq         301
+/prices         /#prices      301
+/treatments     /#treatments  301
+/services       /#treatments  301
+/aesthetics     /#aesthetics  301
+/about          /#about       301
+/contact        /#contact     301
+/book           /#contact     301
+/appointment    /#contact     301
+/blog           /#blog        301
+/guides         /#blog        301
+/toothache      /#toothache   301
+/emergency      /#toothache   301
+/visit          /#visit       301
+/clear-aligners /braces       301
+/aligners       /braces       301
+/orthodontics   /braces       301
+/childrens-dentistry /pediatric-dentistry 301
+/kids-dentistry /pediatric-dentistry 301
+/rct            /root-canal   301
+/root-canal-treatment /root-canal 301
+/implants       /dental-implants 301
+/whitening      /teeth-whitening 301
