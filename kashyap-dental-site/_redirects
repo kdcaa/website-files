@@ -33,3 +33,15 @@
 /root-canal-treatment /root-canal 301
 /implants       /dental-implants 301
 /whitening      /teeth-whitening 301
+
+# Older addresses found in Google / Bing results (added for AI and search visibility)
+/guides/braces-cost-nepal          /braces        301
+/guides/root-canal-cost-nepal      /root-canal    301
+/guides/teeth-cleaning-cost-nepal  /#prices       301
+/guides/*                          /#blog         301
+/dental-emergency                  /#toothache    301
+/dr-rekha-pandey                   /#doctors      301
+/dr-madhav-pandey                  /#doctors      301
+/crowns-bridges                    /#treatments   301
+/general-dentistry                 /#treatments   301
+/treatments/*                      /#treatments   301
