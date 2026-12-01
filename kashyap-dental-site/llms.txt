@@ -12,11 +12,14 @@
 - Map: https://maps.google.com/?cid=2552023128400234002
 - Not connected to any similarly named clinic in India
 
-## Prices in NPR (last updated 13 November 2026; exact cost is agreed before treatment)
+## Prices in NPR (last updated 1 December 2026; exact cost is agreed before treatment)
 - Scaling & polishing: NPR 2,000–4,000
 - Tooth-coloured filling, back tooth: NPR 1,500–2,500 (Composite)
 - Root canal (RCT), single visit: NPR 10,000 (A crown is usually advised afterwards)
+- Root canal (RCT), multiple visits: NPR 8,000–12,000
+- Root canal, child: NPR 3,000
 - Metal braces: NPR 75,000–85,000 (Full treatment; includes X-rays and adjustment visits)
+- Ceramic (tooth-coloured) braces: NPR 90,000–1,00,000 (Full treatment)
 - Clear aligners: NPR 1,30,000–2,40,000 (Depends on case complexity)
 - Bride & Groom Smile Package: On consultation (Priced to your plan; written before treatment starts)
 
