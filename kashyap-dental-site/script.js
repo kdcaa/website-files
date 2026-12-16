@@ -19,7 +19,7 @@ const CLINIC = {
 
   // Online booking: paste your Google Apps Script "Web app URL" here
   // (ends in /exec — see README §5). While empty, the form sends
-  // requests to Netlify Forms instead and the clinic confirms by phone.
+  // asked to use WhatsApp or call.
   bookingApi: 'https://script.google.com/macros/s/AKfycbzjJS0rV6EMZ1e65p7nxpUaYN7f_MBRXIuVpw5tQgI_0zFTvInwfA8fndmyjmsjXvFiJg/exec'
 };
 /* -------------------------------------------------- */
@@ -351,7 +351,7 @@ const CLINIC = {
 
   /* ---------- Booking form ----------
      With CLINIC.bookingApi set: live availability + instant booking via Google.
-     Without it (or if Google can't be reached): request sent to Netlify Forms. */
+     Without it (or if Google can't be reached): patient is asked to use WhatsApp or call. */
   const form = $('#booking-form');
   if (!form) return;
 
@@ -420,7 +420,7 @@ const CLINIC = {
         full = new Set(data.full || []);
       } catch (err) {
         if (token !== availToken) return;
-        // Offline or Google unreachable: show all times; request goes to Netlify instead
+        // Offline or Google unreachable: show all times
       }
       slotsWrap.removeAttribute('aria-busy');
     }
@@ -541,17 +541,6 @@ const CLINIC = {
     successBox.focus();
   }
 
-  async function sendToNetlify(b) {
-    const fd = new FormData(form);
-    fd.set('time', prettyTime(b.time));
-    const res = await fetch('/', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams(fd).toString()
-    });
-    if (!res.ok) throw new Error('HTTP ' + res.status);
-  }
-
   function showError(msg) {
     statusEl.textContent = msg;
     statusEl.className = 'form-status error';
@@ -582,10 +571,9 @@ const CLINIC = {
           return;
         }
         if (result && result.message) { showError(result.message); return; }
-        // Google unreachable → fall through and send as a request instead
+        // Google unreachable: fall through to the message below
       }
-      await sendToNetlify(b);
-      showSuccess(b, false);
+      showError('Online booking is not available right now. Please tap "Send via WhatsApp" or call +977 974-3679953.');
     } catch (err) {
       showError('Your request could not be sent. Please check your internet connection and try again, or book on WhatsApp.');
     } finally {
